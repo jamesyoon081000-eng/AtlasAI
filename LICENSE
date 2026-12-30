@@ -1,0 +1,42 @@
+AtlasAI 이용 허가 조건
+
+Copyright (c) 2026 AtlasAI. All rights reserved.
+모든 권리는 AtlasAI에 있습니다. 이 프로그램은 오픈소스가 아닙니다.
+
+1. 허락하는 것
+   AtlasAI가 공식으로 올린 파일을 받아, 본인 기기에 설치하고
+   개인적인 용도로 무료로 사용할 수 있습니다.
+
+2. 미리 서면 허락을 받지 않으면 할 수 없는 것
+   가. 파일의 전부나 일부를 다시 배포, 공유, 게시하는 것
+   나. 판매, 대여, 유료 제공, 끼워 팔기, 광고 수익 등 상업적으로 쓰는 것
+   다. 앱, 코드, 디자인, 로고, 글을 복제하거나 베껴서 쓰는 것
+   라. 수정하거나, 수정한 것 또는 이를 바탕으로 만든 것을 배포하는 것
+   마. 법이 허용하는 범위를 넘어 분해하거나 소스를 추출하는 것
+   바. 저작권 표시를 지우거나, 만든 사람 또는 운영진인 척하는 것
+   사. 서비스를 공격하거나, 이용 제한을 피하거나, 불법적인 일에 쓰는 것
+
+3. 위반한 경우
+   이 허가는 바로 끝나며, 사용을 멈추고 가진 파일을 지워야 합니다.
+   AtlasAI는 게시물 삭제 요청 등 법에 따른 조치를 할 수 있습니다.
+
+4. 보증과 책임
+   이 프로그램은 있는 그대로 제공됩니다. 법이 허용하는 범위에서,
+   AtlasAI는 오류나 AI 답변의 정확성을 보증하지 않으며
+   사용하다 생긴 손해를 책임지지 않습니다.
+
+5. 다른 사람이 만든 부분
+   Electron, Chromium, AndroidX 등 포함된 오픈소스에는 각각의
+   라이선스가 적용되며, 이 조건은 그 권리를 제한하지 않습니다.
+
+6. GitHub
+   GitHub 이용약관이 이용자에게 주는 권리(GitHub 안에서 보기, 포크)는
+   그대로입니다. 그 밖의 권리는 주지 않습니다.
+
+----------------------------------------------------------------------
+English summary: Proprietary software, all rights reserved. You may
+install and use the official files for free for personal use only.
+Redistribution, sale, commercial use, copying, modification and
+impersonation are prohibited without prior written permission.
+Provided "as is", without warranty. Bundled open source components
+remain under their own licenses.
